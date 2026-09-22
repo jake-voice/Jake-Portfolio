@@ -10,3 +10,12 @@ add_coming_soon.py
 optimize_report*.txt
 optimize_err.txt
 out.log
+
+# ── WorkBuddy 内部目录（记忆/缓存/配置，不随站点发布）──
+.workbuddy/
+
+# ── 操作系统 / 编辑器产生的文件 ──
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log

@@ -41,13 +41,12 @@
     e.preventDefault();
     const name = form.querySelector('#name').value.trim();
     const email = form.querySelector('#email').value.trim();
-    const budget = form.querySelector('#budget').value;
     const msg = form.querySelector('#message').value.trim();
-    const subject = encodeURIComponent('设计委托咨询 · ' + (name || '客户'));
+    const subject = encodeURIComponent('设计交流 · ' + (name || '朋友'));
     const body = encodeURIComponent(
-      `姓名：${name}\n邮箱：${email}\n预算档位：${budget}\n\n需求描述：\n${msg}`
+      `称呼：${name}\n联系方式：${email}\n\n想聊的内容：\n${msg}`
     );
-    window.location.href = `mailto:jake@chronos.art?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:24839513@qq.com?subject=${subject}&body=${body}`;
     form.reset();
     const ok = document.getElementById('formOk');
     if(ok){ ok.style.display = 'block'; setTimeout(() => ok.style.display='none', 6000); }
